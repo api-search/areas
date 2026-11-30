@@ -563,7 +563,6 @@ provider_slugs:
 - elementl
 - entrypointai
 - kalpa-labs
-- kimola
 - parea
 - unionai
 - flywheel
