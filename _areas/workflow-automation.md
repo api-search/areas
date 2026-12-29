@@ -6,7 +6,7 @@ description: This is the index of workflow automation service and tooling repos 
 area_url: https://workflow-automation.apievangelist.com
 area_host: workflow-automation.apievangelist.com
 icon: https://workflow-automation.apievangelist.com/icon-thumb.png
-provider_count: 1655
+provider_count: 1654
 providers:
 - slug: tray-ai
   name: Tray.ai
@@ -1527,7 +1527,6 @@ provider_slugs:
 - unchained-labs
 - saltbox-io
 - b77-ai
-- tryneverclosed-com
 - fizard
 - ontora
 - proscendia-com
@@ -1895,7 +1894,7 @@ related:
 overview: 'Workflow Automation is one of the API Evangelist areas on the [APIs.io](https://apis.io/) network — a focused corner of the API landscape. The full area lives at [workflow-automation.apievangelist.com](https://workflow-automation.apievangelist.com).
 
 
-  30 providers on the network work in this area, including Tray.ai, Plunk, Jitterbit, UiPath, Zapier, n8n, and 24 more — each links out to that provider''s APIs, schemas, and governance artifacts.
+  30 providers on the network work in this area, including Tray.ai, Plunk, Jitterbit, UiPath, Zapier, n8n, and 23 more — each links out to that provider''s APIs, schemas, and governance artifacts.
 
 
   Related areas: iPaaS, AI Automation, Embedded iPaaS, and Management. Browse every area at [areas.apis.io](https://apis.io/areas/).'

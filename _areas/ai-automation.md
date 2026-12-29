@@ -6,7 +6,7 @@ description: AI automation combines artificial intelligence with workflow and pr
 area_url: https://ai-automation.apievangelist.com
 area_host: ai-automation.apievangelist.com
 icon: https://ai-automation.apievangelist.com/icon-thumb.png
-provider_count: 1482
+provider_count: 1481
 providers:
 - slug: poetic
   name: Poetic
@@ -1372,7 +1372,6 @@ provider_slugs:
 - unchained-labs
 - saltbox-io
 - b77-ai
-- tryneverclosed-com
 - fizard
 - hessian
 - instalily
@@ -1722,7 +1721,7 @@ related:
 overview: 'AI Automation is one of the API Evangelist areas on the [APIs.io](https://apis.io/) network — a focused corner of the API landscape. The full area lives at [ai-automation.apievangelist.com](https://ai-automation.apievangelist.com).
 
 
-  30 providers on the network work in this area, including Poetic, Tray.ai, Ada, Dynatrace, Postman, GitHub Actions, and 24 more — each links out to that provider''s APIs, schemas, and governance artifacts.
+  30 providers on the network work in this area, including Poetic, Tray.ai, Ada, Dynatrace, Postman, GitHub Actions, and 23 more — each links out to that provider''s APIs, schemas, and governance artifacts.
 
 
   Related areas: Workflow Automation, Embedded iPaaS, Orchestration, and iPaaS. Browse every area at [areas.apis.io](https://apis.io/areas/).'
